@@ -1,0 +1,21 @@
+{
+  "dataset": "Sign Language MNIST (24 lettres, 28x28)",
+  "train_images": 24709,
+  "val_images": 2746,
+  "test_images": 7172,
+  "logreg_test_accuracy": 0.6965,
+  "cnn_test_accuracy": 1.0,
+  "cnn_errors": 0,
+  "cnn_params": 226120,
+  "latency_ms_cpu": 0.75,
+  "epochs": 8,
+  "robustesse_test": {
+    "original": 1.0,
+    "rotation_20deg": 0.9619,
+    "decalage_4px": 0.9286,
+    "zoom_0.8": 0.9838,
+    "bruit_gaussien_0.1": 0.2637,
+    "flou": 0.9784,
+    "miroir_main_gauche": 0.1541
+  }
+}
