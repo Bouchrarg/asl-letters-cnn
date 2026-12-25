@@ -4,18 +4,27 @@
   "val_images": 2746,
   "test_images": 7172,
   "logreg_test_accuracy": 0.6965,
-  "cnn_test_accuracy": 1.0,
-  "cnn_errors": 0,
+  "cnn_test_accuracy": 0.9999,
+  "cnn_errors": 1,
   "cnn_params": 226120,
-  "latency_ms_cpu": 0.75,
+  "latency_ms_cpu": 0.67,
   "epochs": 8,
-  "robustesse_test": {
+  "robustesse_v1": {
     "original": 1.0,
     "rotation_20deg": 0.9619,
     "decalage_4px": 0.9286,
     "zoom_0.8": 0.9838,
-    "bruit_gaussien_0.1": 0.2637,
     "flou": 0.9784,
+    "bruit_gaussien_0.1": 0.2637,
     "miroir_main_gauche": 0.1541
+  },
+  "robustesse_v2": {
+    "original": 0.9999,
+    "rotation_20deg": 0.8546,
+    "decalage_4px": 0.8243,
+    "zoom_0.8": 0.9453,
+    "flou": 0.9974,
+    "bruit_gaussien_0.1": 0.9802,
+    "miroir_main_gauche": 0.9962
   }
 }
